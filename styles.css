@@ -281,6 +281,36 @@ html.pins .svc h3{font-size:clamp(1.15rem,4.6vw,1.9rem)}
 html.pins .ghost{font-size:clamp(3.5rem,14vw,8rem);top:-.4rem}
 html.pins .svc:not(.is-active) .checks li::before{transform:rotate(-45deg) scale(0)}
 
+/* =================== S4b COSTA AFUERA (nuevos servicios) =================== */
+.offshore{padding:5rem 0;overflow:clip;color:var(--on-d);background:linear-gradient(180deg,var(--navy),var(--navy2))}
+.offshore .wrap{position:relative;z-index:2}
+.offshore .kicker{color:var(--gold)}
+.offshore h2{color:#fff}
+.offshore .lead{color:var(--on-d-m)}
+.off-in{display:grid;gap:2.8rem}
+.off-photo{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--navy2);box-shadow:0 40px 90px -30px rgba(0,0,0,.75);outline:1px solid rgba(242,183,5,.45);outline-offset:10px}
+.off-photo img{width:100%;height:100%;object-fit:cover;object-position:70% 40%;transition:transform 1.2s var(--ease)}
+.off-photo:hover img{transform:scale(1.04)}
+.off-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(6,21,56,.6),transparent 40%);pointer-events:none}
+.off-photo figcaption{position:absolute;left:1.3rem;bottom:1.1rem;z-index:2;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-l)}
+.off-list{display:grid;gap:.7rem;margin:1.8rem 0 2.2rem}
+.off-list a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.25rem 1rem;padding:1rem 1.2rem;border-radius:18px;background:var(--glass);border:var(--glass-b);text-decoration:none;transition:border-color .3s,background .3s,translate .4s var(--ease)}
+.off-list a::after{content:"→";grid-column:2;grid-row:1/3;color:var(--gold);font-family:var(--f-head);font-weight:700;font-size:1.1rem;transition:translate .3s var(--ease)}
+.off-list a:hover{border-color:rgba(242,183,5,.55);background:rgba(255,255,255,.1);translate:0 -2px}
+.off-list a:hover::after{translate:4px 0}
+.off-list .mono{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.off-list h3{font-size:1.05rem;line-height:1.3;color:#fff;letter-spacing:-.01em}
+@media (min-width:900px){
+  .off-in{grid-template-columns:7fr 5fr;align-items:center;gap:4rem}
+  .off-photo{aspect-ratio:auto;height:min(84svh,700px)}
+  .offshore h2{font-size:clamp(2rem,3.4vw,3.1rem)}
+  .off-list{gap:.6rem;margin:1.5rem 0 1.8rem}
+  .off-list a{padding:.85rem 1.2rem}
+}
+/* enlace nuevo del menú de escritorio: solo donde cabe sin partir el encabezado */
+.nav-desk a[href="#costa-afuera"]{white-space:nowrap}
+@media (max-width:1099px){.nav-desk a[href="#costa-afuera"]{display:none}}
+
 /* =================== S5 DC-3 =================== */
 .dc3{padding:5rem 0;overflow:clip;background:linear-gradient(180deg,var(--paper),#E9EEF7)}
 .dc3-in{display:grid;gap:3.5rem}
